@@ -1,0 +1,149 @@
+.app {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.refresh-btn {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.refresh-btn:hover:not(:disabled) {
+  background-color: #45a049;
+}
+
+.refresh-btn:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  font-size: 16px;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e0e0e0;
+}
+
+.error-message {
+  background-color: #ffebee;
+  color: #c62828;
+  padding: 10px;
+  border-radius: 4px;
+  margin: 10px 0;
+  border-left: 4px solid #c62828;
+}
+
+.chart-container {
+  margin: 30px 0;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.chart-controls {
+  margin-bottom: 15px;
+}
+
+.chart-controls select {
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.training-log {
+  margin: 30px 0;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.training-log-info {
+  background-color: #e3f2fd;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #1565c0;
+}
+
+.training-log table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.training-log th, .training-log td {
+  border: 1px solid #ddd;
+  padding: 12px 8px;
+  text-align: center;
+  min-width: 60px;
+}
+
+.training-log th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+  position: sticky;
+  top: 0;
+}
+
+.week-label {
+  font-weight: bold;
+  text-align: left !important;
+  white-space: nowrap;
+  background-color: #f0f0f0;
+  min-width: 200px;
+  padding: 12px !important;
+}
+
+.has-activity {
+  background-color: #e8f5e9;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+/* Hover effects for better interactivity */
+.has-activity:hover {
+  background-color: #c8e6c9;
+  cursor: pointer;
+}
+
+.has-activity.low-mileage {
+    background-color: #f1f8e9;
+}
+
+.has-activity.medium-mileage {
+    background-color: #c5e1a5;
+}
+
+.has-activity.high-mileage {
+    background-color: #8bc34a;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #555;
+  margin-bottom: 15px;
+}
